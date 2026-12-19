@@ -1,5 +1,5 @@
-github.com/Shougo/goda-cmp-ext v0.2.0 h1:lzDTLXLgzld53WOYoG9tVc0iCT/dhXWugS8U5ZJU3FQ=
-github.com/Shougo/goda-cmp-ext v0.2.0/go.mod h1:lgJoeimojMLX3MQlqulF4upgf9kmmUw3iMnvtWIGRAI=
+github.com/Shougo/goda-cmp-ext v0.3.0 h1:Gw7s5WOHUTHfZpONq6fqnCvqgw+dDQrN2BhTMwIFt2s=
+github.com/Shougo/goda-cmp-ext v0.3.0/go.mod h1:607Uu8U1bAs4D2fUBnjAyxRtSDqiymWJtTsi9VvEb7w=
 github.com/Shougo/goda-cmp-ui-pum.vim v0.1.0 h1:LjHdZYkyK+60KuZQVQTyv/6ALNVeGv4NDlgnj6mWITo=
 github.com/Shougo/goda-cmp-ui-pum.vim v0.1.0/go.mod h1:wtp0SCCOE43P6wB1HYrSFvkvjFZF25m5DRqBMVS07Ns=
 github.com/Shougo/goda-cmp.vim v0.10.5 h1:Vb7CWp+3F+JbRsRdEfwSLY1CU9mO7t+MNVbm3VDv3Ns=
