@@ -4,8 +4,8 @@ github.com/Shougo/goda-cmp-ui-pum.vim v0.1.0 h1:LjHdZYkyK+60KuZQVQTyv/6ALNVeGv4N
 github.com/Shougo/goda-cmp-ui-pum.vim v0.1.0/go.mod h1:wtp0SCCOE43P6wB1HYrSFvkvjFZF25m5DRqBMVS07Ns=
 github.com/Shougo/goda-cmp.vim v0.11.0 h1:/xNIv7tNiGjkYD5WBRF8iHw30l9LnU0KRkjxEodj98c=
 github.com/Shougo/goda-cmp.vim v0.11.0/go.mod h1:QYzyr04N/1FEckcxUBGOidtoKamvJKPwF883xs5HfL8=
-github.com/Shougo/goda.vim v0.20.0 h1:vGnKPh6qoKB93Zrbwpq37q9OXPfvASIEpEro2lU8OiA=
-github.com/Shougo/goda.vim v0.20.0/go.mod h1:ohGPksso9XrqpdVRLS3TzoUtz2x3yMT8x+x+MnMpbM8=
+github.com/Shougo/goda.vim v0.22.0 h1:L7u//+8PJO5dmFU4iUqV6HpVhrpjzfBpwrq+c5DCQO4=
+github.com/Shougo/goda.vim v0.22.0/go.mod h1:DWHjum6Tqu7XOwhFeZqVXloHSgjrI+TsaPaZ8vMnND4=
 github.com/airRnot1106/goda-cmp-ext-copilot.vim v0.0.0-20261113142212-45ccbf080520 h1:lDiERD83KPsZVPGJ6HSGWDM7ft6I5ex7F9wxQI/sAFU=
 github.com/airRnot1106/goda-cmp-ext-copilot.vim v0.0.0-20261113142212-45ccbf080520/go.mod h1:feNk7cnpYf5AevXfZ1m97ubZyVxbrxh5IOa3JDv3riA=
 github.com/airRnot1106/goda-cmp-ext-maccy.vim v0.0.0-20261123135750-5acddc4c9d58 h1:s8EArQXK3rA709pfFhD+MGeZj0NEGDU/jS+QTVcgVrY=
@@ -28,6 +28,8 @@ github.com/ncruces/go-strftime v1.1.0 h1:vtPmPWMkb539RGV9WpWT9EwJGvrOCKvMNI4obWL
 github.com/ncruces/go-strftime v1.1.0/go.mod h1:yVaq7iwCN09vHRrKBrrflXT0M9tTMG2KmZ9Fj7xeG/g=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94icq4NjY3clb7Lk8O1qJ8BdBEF8z0ibU0rE=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
+go.ymotongpoo.com/pbt v0.8.3 h1:QILJ4qDS8tw2II6MsJn03SD4ESraL4S0lGrnpcsqszw=
+go.ymotongpoo.com/pbt v0.8.3/go.mod h1:8KtxnDSoR8jBmKVtkWMNyqmf3+kjxE7E0A7yBeZD4Y0=
 golang.org/x/mod v0.42.0 h1:ICeL3t2L30ljSPHHxDnR4fqVcBt/zR2zJAb9juavmQg=
 golang.org/x/mod v0.42.0/go.mod h1:u5fzIrRInkL8MaO1cbRkUHT64v303YIT5KEqpNr7jRs=
 golang.org/x/sync v0.24.0 h1:iqiDrGoDgyuvAKrhLQthUEzU/R378N78gXbBjxed7oA=
